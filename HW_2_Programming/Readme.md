@@ -44,9 +44,3 @@ This command will run linear regression on a 1D linear data (the x-axis is the f
 This command will run linear regression on a 1D quadratic data (the x-axis is the feature and the y-axis is the label). The code will produce polynomial = 2 representation for the data (i.e., `X` becomes 2-by-N). You will see the resulting `w` and `b` being displayed in your command line. You will also see the training (on red points) and test error (on blue points).
 
 * The code will generate `quadratic_2.png` and `Results_quadratic_2.npz`, which you will include in your submission.
-
-## What to submit:
-
-* Your completed python script `LR.py`
-
-* Your 4 generated results for Question 2: `linear_1.png`, `quadratic_2.png`, `Results_linear_1.npz`, and `Results_quadratic_2.npz`
